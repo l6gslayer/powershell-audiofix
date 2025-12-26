@@ -13,7 +13,7 @@ Quick start:
 
 ```powershell
 .
-cd 'c:\Users\edwar\source\repos\powershell-audiofix'
+cd 'c:\scripts\powershell-audiofix'
 .
 .\Set-DefaultAudioDevice.ps1 -DeviceName "Your Device Name Here" -SetCommunications
 ```
@@ -40,3 +40,5 @@ Notes:
 - The script attempts to install the `AudioDeviceCmdlets` module from PSGallery into the CurrentUser scope if missing.
 - If the module install is blocked by policy, install it manually with: `Install-Module AudioDeviceCmdlets -Scope CurrentUser`.
 - If you prefer a startup shortcut instead of a scheduled task, place a link to run the `Set-DefaultAudioDevice.ps1` script in the Windows Startup folder.
+
+Thank you to frgnca for providing the used cmdlet https://github.com/frgnca/AudioDeviceCmdlets
